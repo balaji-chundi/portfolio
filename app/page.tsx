@@ -4,11 +4,13 @@ export default function Home() {
       {/* Hero Section */}
       <section className="flex flex-col items-center justify-center py-32 text-center">
         <h1 className="text-5xl font-bold text-white mb-4">
-          Crafting AI-Powered Real-World Impact
+          Data Scientist: Solving Complexity with Applied Intelligence
         </h1>
         <p className="text-gray-400 max-w-xl text-lg">
-          I build intelligent products that solve messy world problems — from automating claim
-          corrections to smarter document understanding and faster decision systems.
+          I'm a fast-paced AI developer who thrives on complex systems.
+          My products are built to solve the messiest real-world issues: be it correcting thousands of claims or
+          mastering document intelligence and they are designed from the ground up to be highly scalable and instantly adaptable.
+          I transform intricate problems into robust, intelligent solutions.
         </p>
 
         <div className="flex gap-4 mt-8">
