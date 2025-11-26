@@ -1,8 +1,18 @@
+import Image from "next/image";
+
 export default function Home() {
   return (
     <main className="min-h-screen bg-black text-white flex flex-col">
       {/* Hero Section */}
       <section className="flex flex-col items-center justify-center py-32 text-center">
+        <Image
+          src="/profile_pic.jpg"
+          alt="Balaji Chundi"
+          width={160}
+          height={160}
+          className="rounded-full border border-gray-700 mb-6 shadow-lg"
+          priority
+        />
         <h1 className="text-5xl font-bold text-white mb-4">
           Data Scientist: Solving Complexity with Applied Intelligence
         </h1>
